@@ -2,6 +2,17 @@ Welcome to the graylog-plugin-logging-alert wiki!
 
 # Activities
 
+## Build
+
+```
+mvn package
+```
+
+To skip the web build:
+```
+mvn package -Dskip.web.build=true
+```
+
 ## Update plugin version
 
 The version of a plugin should be changed in different places:
