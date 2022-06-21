@@ -16,7 +16,7 @@ mvn package -Dskip.web.build=true
 ## Update plugin version
 
 The version of a plugin should be changed in different places:
-* pom.xml, tag <version></version>
+* pom.xml, tag `<version></version>`
 * package.json, field version
 * CHANGELOG.md, version number of the latest entry
 
