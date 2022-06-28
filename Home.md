@@ -37,3 +37,11 @@ git tag -s $VERSION -m "Release $VERSION"
 git push origin --tags
 ```
 If everything goes well, the release will be automatically built and published on maven central.
+
+
+## Create a maintenance branch
+
+```
+git checkout -b M.m.X
+git push --set-upstream origin M.m.X
+```
