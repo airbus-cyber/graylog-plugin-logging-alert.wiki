@@ -42,6 +42,6 @@ If everything goes well, the release will be automatically built and published o
 ## Create a maintenance branch
 
 ```
-git checkout -b M.m.X
+git switch -c M.m.X
 git push --set-upstream origin M.m.X
 ```
