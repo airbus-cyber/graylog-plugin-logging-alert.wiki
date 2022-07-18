@@ -45,3 +45,10 @@ If everything goes well, the release will be automatically built and published o
 git switch -c M.m.X
 git push --set-upstream origin M.m.X
 ```
+
+## Delete a branch
+
+```
+git push --delete origin issueXXX
+git branch --delete issueXXX
+```
