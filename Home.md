@@ -39,16 +39,25 @@ git push origin --tags
 If everything goes well, the release will be automatically built and published on maven central.
 
 
-## Create a maintenance branch
+## Branch operations
 
+The name of a branch is either:
+* M.m.x, for maintenance branches, or
+* issueXXX, for issue branches
+
+### Create a branch
 ```
-git switch -c M.m.X
-git push --set-upstream origin M.m.X
+git switch -c <branch-name>
+git push --set-upstream origin <branch-name>
 ```
 
-## Delete a branch
-
+### Rebase a branch on master
 ```
-git push --delete origin issueXXX
-git branch --delete issueXXX
+git rebase master
+```
+
+### Delete a branch
+```
+git push --delete origin <branch-name>
+git branch --delete <branch-name>
 ```
