@@ -13,6 +13,12 @@ To skip the web build:
 mvn package -Dskip.web.build=true
 ```
 
+To only execute only the web tests:
+```
+./node/yarn/dist/bin/yarn test
+```
+
+
 ## Update plugin version
 
 The version of a plugin should be changed in different places:
