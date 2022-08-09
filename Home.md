@@ -62,6 +62,13 @@ git push --set-upstream origin <branch-name>
 git rebase master
 ```
 
+### Merge a branch in master
+```
+git switch master
+git merge <branch-name>
+git push
+```
+
 ### Delete a branch
 ```
 git push --delete origin <branch-name>
