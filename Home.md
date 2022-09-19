@@ -74,3 +74,13 @@ git push
 git push --delete origin <branch-name>
 git branch --delete <branch-name>
 ```
+
+## Manage dependencies
+
+## Update Graylog
+
+## Update JS dependencies
+
+* Delete yarn.lock file
+* Build: mvn package
+* Commit the newly created yarn.lock
