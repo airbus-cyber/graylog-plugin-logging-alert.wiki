@@ -79,6 +79,12 @@ git branch --delete <branch-name>
 
 ## Update Graylog
 
+* Review the releases descriptions (https://www.graylog.org/releases) and changelogs (https://docs.graylog.org/docs/changelog)
+* Update tag <parent><version></version></parent> in pom.xml
+* Update version compatibility table in README.md
+* update graylog version in the tests docker-compose (runtime/docker-compose.yml)
+* if necessary, update the version define in method getRequiredVersion of the class which implements interface org.graylog2.plugin.PluginMetaData in the plugin
+
 ## Update JS dependencies
 
 * Delete yarn.lock file
