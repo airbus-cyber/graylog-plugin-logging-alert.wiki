@@ -84,6 +84,7 @@ git branch --delete <branch-name>
 ## Update Graylog
 
 * Review the releases descriptions (https://www.graylog.org/releases) and changelogs (https://docs.graylog.org/docs/changelog)
+* Review the upgrade steps described in [UPGRADING.md](https://github.com/Graylog2/graylog2-server/blob/master/UPGRADING.md)
 * Update tag <parent><version></version></parent> in pom.xml
 * Update version compatibility table in README.md
 * update graylog version in the tests docker-compose (runtime/docker-compose.yml)
