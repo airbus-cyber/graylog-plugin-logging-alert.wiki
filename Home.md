@@ -18,6 +18,10 @@ To only execute only the web tests:
 ./node/yarn/dist/bin/yarn test
 ```
 
+To check the license headers:
+```
+mvn license:check
+```
 
 ## Update plugin version
 
