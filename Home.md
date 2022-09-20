@@ -102,4 +102,4 @@ git branch --delete <branch-name>
 * change license file LICENSE
 * change license badge in README.md
 * update License section in README.md
-* update license header in all java, jsx, tsx and css files
+* update license header in all java, jsx, tsx, js and css files
