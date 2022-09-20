@@ -94,3 +94,12 @@ git branch --delete <branch-name>
 * Delete yarn.lock file
 * Build: mvn package
 * Commit the newly created yarn.lock
+
+## Update License
+
+* update tag licenses in pom.xml
+* update configuration of plugin license-maven-plugin in pom.xml
+* change license file LICENSE
+* change license badge in README.md
+* update License section in README.md
+* update license header in all java, jsx, tsx and css files
