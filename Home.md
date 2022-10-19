@@ -52,7 +52,7 @@ If everything goes well, the release will be automatically built and published o
 ## Branch operations
 
 The name of a branch is either:
-* M.m.x, for maintenance branches, or
+* M.m.X, for maintenance branches, or
 * issueXXX, for issue branches
 
 ### Create a branch
