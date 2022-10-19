@@ -42,7 +42,7 @@ Check the CHANGELOG.md content.
 
 Then, tag with the version number and push:
 ```
-VERSION=$(mvn help:evaluate -Dexpression=project.version -q -DforceStdout); echo $VERSION
+VERSION=$(mvn help:evaluate -Dexpression=project.version -q -DforceStdout) && echo $VERSION
 git tag -s $VERSION -m "Release $VERSION"
 git push origin --tags
 ```
