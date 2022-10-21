@@ -73,6 +73,18 @@ git merge <branch-name>
 git push
 ```
 
+* to resolve a conflict in favor of the branch we are on
+```
+git checkout --ours <path-to-conflicted-file>
+git add 
+```
+
+* to resolve a conflict in favor of the branch that is merged
+```
+git checkout --theirs <path-to-conflicted-file>
+git add 
+```
+
 ### Delete a branch
 ```
 git push --delete origin <branch-name>
