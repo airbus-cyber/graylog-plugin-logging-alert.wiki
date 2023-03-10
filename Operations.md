@@ -19,7 +19,8 @@ To check the license headers:
 mvn license:check
 ```
 
-# Update plugin version
+# Version management
+## Update plugin version
 
 The version of a plugin should be changed in different places:
 * pom.xml, tag `<version></version>`
@@ -32,7 +33,7 @@ git commit -m "Bump M.m.p"
 git push
 ```
 
-# Publish a new version
+## Publish a new version
 
 Check the CHANGELOG.md content.
 
