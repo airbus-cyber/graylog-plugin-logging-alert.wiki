@@ -19,7 +19,7 @@ To check the license headers:
 mvn license:check
 ```
 
-# Version management
+# Manage versions
 ## Update plugin version
 
 The version of a plugin should be changed in different places:
