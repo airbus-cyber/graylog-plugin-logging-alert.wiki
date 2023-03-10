@@ -1,8 +1,4 @@
-Welcome to the graylog-plugin-logging-alert wiki!
-
-# Activities
-
-## Build
+# Build
 
 ```
 mvn package
@@ -23,7 +19,7 @@ To check the license headers:
 mvn license:check
 ```
 
-## Update plugin version
+# Update plugin version
 
 The version of a plugin should be changed in different places:
 * pom.xml, tag `<version></version>`
@@ -36,7 +32,7 @@ git commit -m "Bump M.m.p"
 git push
 ```
 
-## Publish a new version
+# Publish a new version
 
 Check the CHANGELOG.md content.
 
@@ -49,24 +45,24 @@ git push origin --tags
 If everything goes well, the release will be automatically built and published on maven central.
 
 
-## Branch operations
+# Branch operations
 
 The name of a branch is either:
 * M.m.X, for maintenance branches, or
 * issueXXX, for issue branches
 
-### Create a branch
+## Create a branch
 ```
 git switch -c <branch-name>
 git push --set-upstream origin <branch-name>
 ```
 
-### Rebase a branch on master
+## Rebase a branch on master
 ```
 git rebase master
 ```
 
-### Merge a branch in master
+## Merge a branch in master
 ```
 git switch master
 git merge <branch-name>
@@ -85,13 +81,13 @@ git checkout --theirs <path-to-conflicted-file>
 git add 
 ```
 
-### Delete a branch
+## Delete a branch
 ```
 git push --delete origin <branch-name>
 git branch --delete <branch-name>
 ```
 
-## Manage dependencies
+# Manage dependencies
 
 ## Update Graylog
 
