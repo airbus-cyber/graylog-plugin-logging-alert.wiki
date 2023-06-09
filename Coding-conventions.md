@@ -4,6 +4,7 @@
 * avoid `ref`
 * use [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 * prefer typescript (.tsx)
+* use CamelCase
 
 ## React
 * avoid class components
@@ -15,12 +16,12 @@
 Full component syntax example:
 ```
 const Component = ({target, disabled}) => {
-    const [configuration, setConfiguration] = useState({ color: 'blue', field_length: 10 });
+    const [configuration, setConfiguration] = useState({ color: 'blue', length: 10 });
 
     const _incrementFieldLength = () => {
         setConfiguration({
             ...configuration,
-            field_length: configuration.field_length +1
+            length: configuration.field_length +1
         });
     };
 }
