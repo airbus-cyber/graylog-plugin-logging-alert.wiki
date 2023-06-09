@@ -15,6 +15,14 @@
 Full component syntax example:
 ```
 const Component = ({target, disabled}) => {
+    const [configuration, setConfiguration] = useState({ color: 'blue', field_length: 10 });
+
+    const _incrementFieldLength = () => {
+        setConfiguration({
+            ...configuration,
+            field_length: configuration.field_length +1
+        });
+    };
 }
 
 Component.propTypes = {
