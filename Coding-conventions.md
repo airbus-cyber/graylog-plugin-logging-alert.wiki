@@ -3,10 +3,30 @@
 * do not use `../` in imports (always go down)
 * avoid `ref`
 * use [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+* prefer typescript (.tsx)
 
 ## React
 * avoid class components
 * prefer arrow function components
+* define `propTypes`, possible types are `bool`, `string`, `func`, `array`, `object`
+* `useState`
+* `useEffect`
+
+Full component syntax example:
+```
+const Component = ({target, disabled}) => {
+}
+
+Component.propTypes = {
+    target: PropTypes.string.isRequired,
+    disabled: PropTypes.bool,
+}
+```
+
+## Internationalization (react-intl)
+* `useIntl`
+* `FormattedMessage`
 
 ## Graylog components
 * `components/common/Select`: use `clearable={false}` to ensure there is always a value
+* `useStore`
