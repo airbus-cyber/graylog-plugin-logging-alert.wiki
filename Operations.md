@@ -36,7 +36,7 @@ git push
 
 ## Publish a new version
 
-Check the CHANGELOG.md content.
+If this is a minor or major version, check that all dependencies are up to date before publication. Check the CHANGELOG.md content.
 
 Then, tag with the version number and push:
 ```
