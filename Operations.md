@@ -95,7 +95,7 @@ git branch --delete <branch-name>
 
 * Review the releases descriptions (https://www.graylog.org/releases) and changelogs (https://docs.graylog.org/docs/changelog)
 * Review the upgrade steps described in [UPGRADING.md](https://github.com/Graylog2/graylog2-server/blob/master/UPGRADING.md)
-* Update tag <parent><version></version></parent> in pom.xml
+* Update tag `<parent><version></version></parent>` in pom.xml with the desired [graylog-plugin-web-parent](https://central.sonatype.com/artifact/org.graylog.plugins/graylog-plugin-web-parent) version
 * Update version compatibility table in README.md
 * update graylog version in the tests docker-compose (runtime/docker-compose.yml)
 * if necessary, update the version define in method getRequiredVersion of the class which implements interface org.graylog2.plugin.PluginMetaData in the plugin
