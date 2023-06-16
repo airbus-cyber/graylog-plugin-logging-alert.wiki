@@ -99,6 +99,8 @@ git branch --delete <branch-name>
 * Update version compatibility table in README.md
 * update graylog version in the tests docker-compose (runtime/docker-compose.yml)
 * if necessary, update the version define in method getRequiredVersion of the class which implements interface org.graylog2.plugin.PluginMetaData in the plugin
+* if necessary update the build docker
+* if necessary update the github actions file (`.github/workflows/ci.yml`)
 
 ## Update JS dependencies
 
