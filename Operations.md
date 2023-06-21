@@ -13,6 +13,10 @@ To only execute only the web tests:
 ```
 ./node/yarn/dist/bin/yarn test
 ```
+Note: if node is not globally installed (or is too old), then do:
+```
+PATH=$(pwd)/node:$PATH ./node/yarn/dist/bin/yarn test
+```
 
 To check the license headers:
 ```
