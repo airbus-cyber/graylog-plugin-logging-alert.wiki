@@ -39,3 +39,7 @@ Component.propTypes = {
 ## Graylog components
 * `components/common/Select`: use `clearable={false}` to ensure there is always a value
 * `useStore`
+
+# Java
+
+* use CamelCase
