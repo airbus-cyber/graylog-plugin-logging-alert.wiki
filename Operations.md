@@ -17,6 +17,10 @@ Note: if node is not globally installed (or is too old), then do:
 ```
 PATH=$(pwd)/node:$PATH ./node/yarn/dist/bin/yarn test
 ```
+To execute just one test file:
+```
+./node/yarn/dist/bin/yarn test -- src/web/wizard/components/rules/AlertRuleList.test.jsx
+```
 
 To check the license headers:
 ```
