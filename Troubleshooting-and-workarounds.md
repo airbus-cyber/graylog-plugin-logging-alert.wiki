@@ -4,6 +4,35 @@ If the deploy phase of a release build failed and the jar is not present on mave
 * https://repo1.maven.org/maven2/com/airbus-cyber-security/graylog/graylog-plugin-correlation-count/
 * https://oss.sonatype.org/#nexus-search;quick~graylog-plugin-correlation-count
 
+If the staging was successful but the release not executed, the following pipeline can be executed to release:
+```
+name: Continuous Integration
+
+on: push
+
+env:
+  JAVA_VERSION: 17
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Check out repository code
+        uses: actions/checkout@v3
+        with:
+          path: plugin
+      - name: Releasing to Maven Central
+        working-directory: plugin
+        env:
+          SONATYPE_USERNAME: ${{ secrets.SONATYPE_USERNAME }}
+          SONATYPE_PASSWORD: ${{ secrets.SONATYPE_PASSWORD }}
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+        run: |
+          echo -n "$GPG_PRIVATE_KEY" | gpg2 --batch --allow-secret-key-import --import
+          mvn org.sonatype.plugins:nexus-staging-maven-plugin:release -DstagingRepositoryId=comairbus-cyber-securitygraylog-1099 --settings deployment/settings.xml
+```
+
 If the maven central publication completely fails, it is always possible to publish jars in the local repository cache. But that's a workaround to achieve local builds only.
 ```
 mvn install:install-file -Dfile=target/graylog-plugin-logging-alert-4.0.0.jar -DgroupId=com.airbus-cyber-security.graylog -DartifactId=graylog-plugin-logging-alert -Dversion=4.0.0 -Dpackaging=jar -DgeneratePom=true -DcreateChecksum=true
