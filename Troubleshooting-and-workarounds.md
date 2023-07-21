@@ -32,6 +32,10 @@ jobs:
           echo -n "$GPG_PRIVATE_KEY" | gpg2 --batch --allow-secret-key-import --import
           mvn org.sonatype.plugins:nexus-staging-maven-plugin:release -DstagingRepositoryId=comairbus-cyber-securitygraylog-1099 --settings deployment/settings.xml
 ```
+You may then need to remove the last commit (this should be avoided):
+```
+git reset --hard HEAD^
+```
 
 If the maven central publication completely fails, it is always possible to publish jars in the local repository cache. But that's a workaround to achieve local builds only.
 ```
