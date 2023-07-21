@@ -35,6 +35,7 @@ jobs:
 You may then need to remove the last commit (this should be avoided):
 ```
 git reset --hard HEAD^
+git push --force
 ```
 
 If the maven central publication completely fails, it is always possible to publish jars in the local repository cache. But that's a workaround to achieve local builds only.
