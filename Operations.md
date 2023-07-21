@@ -19,7 +19,7 @@ PATH=$(pwd)/node:$PATH ./node/yarn/dist/bin/yarn test
 ```
 To execute just one test file:
 ```
-./node/yarn/dist/bin/yarn test -- src/web/path/to/TestFile.test.jsx
+./node/yarn/dist/bin/yarn test src/web/path/to/TestFile.test.jsx
 ```
 
 To check the license headers:
