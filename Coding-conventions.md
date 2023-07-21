@@ -11,7 +11,8 @@
 * prefer arrow function components
 * define `propTypes`, possible types are `bool`, `string`, `func`, `array`, `object`
 * `useState`
-* `useEffect`
+* [`useEffect`](https://react.dev/reference/react/useEffect), see in particular the impact of its second parameter [here](https://react.dev/reference/react/useEffect#examples-dependencies)
+* `useHistory`
 
 Full component syntax example:
 ```
