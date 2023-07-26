@@ -41,6 +41,10 @@ Component.propTypes = {
 * `components/common/Select`: use `clearable={false}` to ensure there is always a value
 * `useStore`
 
+## Jest
+* `jest.mock(module_name)` to [mock a module](https://jestjs.io/docs/mock-functions#mocking-modules)
+* `jest.fn()` to [mock a function](https://jestjs.io/docs/mock-functions#using-a-mock-function)
+
 # Java
 
 * use CamelCase
