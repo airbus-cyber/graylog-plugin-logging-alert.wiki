@@ -9,7 +9,7 @@
 ## React
 * avoid class components
 * prefer arrow function components
-* define `propTypes`, possible types are `bool`, `string`, `func`, `array`, `object`
+* define `propTypes`, possible types are `bool`, `string`, `func`, `array`, `object`, `number` (see https://www.npmjs.com/package/prop-types)
 * `useState`
 * [`useEffect`](https://react.dev/reference/react/useEffect). In particular for asynchronous calls to the server that updates the state. See also the impact of its second parameter [here](https://react.dev/reference/react/useEffect#examples-dependencies)
 * `useHistory`
