@@ -16,6 +16,8 @@
 
 Full component syntax example:
 ```
+import { useState } from 'react';
+...
 const Component = ({target, disabled}) => {
     const [configuration, setConfiguration] = useState({ color: 'blue', length: 10 });
 
