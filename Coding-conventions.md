@@ -11,22 +11,30 @@
 * prefer arrow function components
 * define `propTypes`, possible types are `bool`, `string`, `func`, `array`, `object`
 * `useState`
-* [`useEffect`](https://react.dev/reference/react/useEffect), see in particular the impact of its second parameter [here](https://react.dev/reference/react/useEffect#examples-dependencies)
+* [`useEffect`](https://react.dev/reference/react/useEffect). In particular for asynchronous calls to the server that updates the state. See also the impact of its second parameter [here](https://react.dev/reference/react/useEffect#examples-dependencies)
 * `useHistory`
 
 Full component syntax example:
 ```
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 ...
 const Component = ({target, disabled}) => {
-    const [configuration, setConfiguration] = useState({ color: 'blue', length: 10 });
+    const [configuration, setConfiguration] = useState({ color: 'blue', length: 10, length: 0 });
 
-    const _incrementFieldLength = () => {
+    useEffect(() => {
+        asynchronousCallToRetrieveConfiguration().then((configuration) => {
+             setConfiguration(configuration);
+        });
+    }, []);
+
+    const _incrementLength = () => {
         setConfiguration({
             ...configuration,
-            length: configuration.field_length +1
+            length: configuration.length +1
         });
     };
+
+    return ...;
 }
 
 Component.propTypes = {
