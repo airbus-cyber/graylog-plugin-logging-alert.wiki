@@ -35,6 +35,11 @@ Component.propTypes = {
 
 ## Internationalization (react-intl)
 * `useIntl`
+```
+import { useIntl } from 'react-intl';
+...
+const intl = useIntl();
+```
 * `FormattedMessage`
 
 ## Graylog components
