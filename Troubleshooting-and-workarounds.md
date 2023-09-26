@@ -45,5 +45,9 @@ mvn install:install-file -Dfile=target/graylog-plugin-correlation-count-4.0.0.ja
 ```
 
 # More ideas to try out
+* Check the error is the following
+```
+SEVERE: A message body reader for Java class com.sonatype.nexus.staging.api.dto.StagingProfileRepositoryDTO, and Java type class com.sonatype.nexus.staging.api.dto.StagingProfileRepositoryDTO, and MIME media type text/html was not found
+```
 * log in https://oss.sonatype.org/#stagingRepositories
 * and follow the direction given there https://help.sonatype.com/repomanager2/staging-releases/managing-staging-repositories
