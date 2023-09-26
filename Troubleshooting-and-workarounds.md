@@ -43,3 +43,7 @@ If the maven central publication completely fails, it is always possible to publ
 mvn install:install-file -Dfile=target/graylog-plugin-logging-alert-4.0.0.jar -DgroupId=com.airbus-cyber-security.graylog -DartifactId=graylog-plugin-logging-alert -Dversion=4.0.0 -Dpackaging=jar -DgeneratePom=true -DcreateChecksum=true
 mvn install:install-file -Dfile=target/graylog-plugin-correlation-count-4.0.0.jar -DgroupId=com.airbus-cyber-security.graylog -DartifactId=graylog-plugin-correlation-count -Dversion=4.0.0 -Dpackaging=jar -DgeneratePom=true -DcreateChecksum=true
 ```
+
+# More ideas to try out
+* log in https://oss.sonatype.org/#stagingRepositories
+* and follow the direction given there https://help.sonatype.com/repomanager2/staging-releases/managing-staging-repositories
