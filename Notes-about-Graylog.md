@@ -12,6 +12,10 @@ The extreme majority are REST resources.
 # Classes
 ## org.graylog
 
-### events.notifications.EventNotificationContext
+### events
+#### processor.EventProcessor
+Parent interface of all classes which create events. Implemented by `org.graylog.events.processor.aggregation.AggregationEventProcessor` and `org.graylog.events.processor.systemnotification.SystemNotificationEventProcessor`.
+
+#### notifications.EventNotificationContext
 
 ### scheduler.JobTriggerDto
