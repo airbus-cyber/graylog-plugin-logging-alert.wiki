@@ -76,3 +76,13 @@ const intl = useIntl();
                 date = messageSummary.getTimestamp();
             }
   ```
+* Avoid abbreviations
+
+  incorrect
+  ```java
+    EventNotificationContext ctx;
+  ```
+  correct
+  ```java
+    EventNotificationContext context;
+  ```
