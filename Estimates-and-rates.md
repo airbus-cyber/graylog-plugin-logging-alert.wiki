@@ -5,5 +5,5 @@ When doing estimates, it is not necessarily a valid approach to convert complexi
 |Tiny   | < 1 day     |
 |Small  |   1-3 days  |
 |Medium |   4-6 days  |
-|Large  |   7-15 days |
-|X-Large| > 15 days   |
+|Large  |   7-10 days |
+|X-Large| > 10 days   |
