@@ -7,6 +7,7 @@ grep -rn "@Path"
 ```
 The extreme majority are REST resources.
 
+# Architecture
 
 # Classes
 ## org.graylog
