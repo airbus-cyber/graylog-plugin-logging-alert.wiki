@@ -3,7 +3,7 @@ When doing estimates, it is not necessarily a valid approach to convert complexi
 |Size   |Time range   |
 |-------|-------------|
 |Tiny   | < 1 day     |
-|Small  | < 2-3 days  |
-|Medium | < 5 days    |
-|Large  | < 8-10 days |
-|X-Large| 15 days+    |
+|Small  |   1-3 days  |
+|Medium |   4-6 days  |
+|Large  |   7-15 days |
+|X-Large| > 15 days   |
