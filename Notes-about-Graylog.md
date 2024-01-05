@@ -6,3 +6,11 @@ To find all files which describe web resources do a search for `@Path` in `grayl
 grep -rn "@Path"
 ```
 The extreme majority are REST resources.
+
+
+# Classes
+## org.graylog
+
+### events.notifications.EventNotificationContext
+
+### scheduler.JobTriggerDto
