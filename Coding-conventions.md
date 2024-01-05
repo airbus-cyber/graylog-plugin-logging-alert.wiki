@@ -63,3 +63,16 @@ const intl = useIntl();
 # Java
 
 * use CamelCase
+* do not omit brackets around if with one statements
+  
+  incorrect
+  ```java
+            if (messageSummary.getTimestamp().isBefore(date))
+                date = messageSummary.getTimestamp();
+  ```
+  correct
+  ```java
+            if (messageSummary.getTimestamp().isBefore(date)) {
+                date = messageSummary.getTimestamp();
+            }
+  ```
