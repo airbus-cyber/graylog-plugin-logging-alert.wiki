@@ -19,6 +19,7 @@ List of class names encountered so far:
 * [pull-left](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [pull-right](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [table-hover](https://getbootstrap.com/docs/3.4/css/#tables-hover-rows)
+* [actions](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L491)
 * [content](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L161), may be locally overrided for Row for instance (https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/components/bootstrap/Row.tsx)
 * [has-bm](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L182)
 * [limited](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L262)
