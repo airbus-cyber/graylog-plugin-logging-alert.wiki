@@ -14,6 +14,7 @@ It seems we are using different ways to apply style to components => should make
 * attribute `style` for ad-hoc styling, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/inputs/FieldRule.jsx#L171
 
 List of class names encountered so far:
+* [pull-left](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [pull-right](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [table-hover](https://getbootstrap.com/docs/3.4/css/#tables-hover-rows)
 * [content](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L161), may be locally overrided for Row for instance (https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/components/bootstrap/Row.tsx)
