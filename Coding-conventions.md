@@ -14,6 +14,8 @@ It seems we are using different ways to apply style to components => should make
 * attribute `style` for ad-hoc styling, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/inputs/FieldRule.jsx#L171
 
 List of class names encountered so far:
+* [btn](https://getbootstrap.com/docs/3.4/css/#buttons-tags)
+* [btn-primary](https://getbootstrap.com/docs/3.4/css/#buttons-options)
 * [pull-left](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [pull-right](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 * [table-hover](https://getbootstrap.com/docs/3.4/css/#tables-hover-rows)
