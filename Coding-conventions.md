@@ -6,6 +6,17 @@
 * prefer typescript (.tsx)
 * use CamelCase
 
+# css
+It seems we are using different ways to apply style to components => should make some stricter rules
+* attribute `className` with some class names from graylog (various origins...)
+* attribute `className` with [css-modules](https://github.com/css-modules/css-modules), see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/rules/AlertRuleForm.jsx#L241
+* defining our own styled components, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/containers/HighlightedDiv.jsx#L18
+* attribute `style` for ad-hoc styling, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/inputs/FieldRule.jsx#L171
+
+TODO: 
+* It seems to me, attribute style should be removed.
+* list all class names, see where they originate from, check they work, decide which ones are authorized
+
 ## React
 * avoid class components
 * prefer arrow function components
