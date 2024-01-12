@@ -18,6 +18,7 @@ List of class names encountered so far:
 * [table-hover](https://getbootstrap.com/docs/3.4/css/#tables-hover-rows)
 * [content](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L161), may be locally overrided for Row for instance (https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/components/bootstrap/Row.tsx)
 * [has-bm](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L182)
+* [limited](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-web-interface/src/theme/GlobalThemeStyles.js#L262)
 
 TODO: 
 * It seems to me, attribute style should be removed. The use of css modules, most probably too. And would it be possible to use class names from graylog but by importing them, instead of using a string constant?
