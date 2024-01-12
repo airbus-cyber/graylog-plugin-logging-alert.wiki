@@ -8,10 +8,13 @@
 
 # css
 It seems we are using different ways to apply style to components => should make some stricter rules
-* attribute `className` with some class names from graylog (various origins...)
+* attribute `className` with some class names from graylog (various origins...), bootstrap...
 * attribute `className` with [css-modules](https://github.com/css-modules/css-modules), see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/rules/AlertRuleForm.jsx#L241
 * defining our own styled components, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/containers/HighlightedDiv.jsx#L18
 * attribute `style` for ad-hoc styling, see for instance https://github.com/airbus-cyber/graylog-plugin-alert-wizard/blob/5.1.1/src/web/wizard/components/inputs/FieldRule.jsx#L171
+
+List of class names encountered so far:
+* [pull-right](https://getbootstrap.com/docs/3.4/css/#helper-classes-floats)
 
 TODO: 
 * It seems to me, attribute style should be removed.
