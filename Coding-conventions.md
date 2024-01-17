@@ -65,6 +65,12 @@ Component.propTypes = {
 }
 ```
 
+### React documentation
+* how to render lists: https://react.dev/learn/rendering-lists
+* how to update arrays: https://react.dev/learn/updating-arrays-in-state
+* how to manage state (contexts and reducers): https://react.dev/learn/managing-state
+* how to chain state updates: https://react.dev/learn/queueing-a-series-of-state-updates
+
 ## Internationalization (react-intl)
 * `useIntl`
 ```
