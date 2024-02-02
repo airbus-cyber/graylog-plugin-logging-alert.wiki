@@ -19,4 +19,4 @@ The extreme majority are REST resources.
       * search.EventsSearchService
       * rest.EventsResource: API entry point for `/events/search` and `/events/{event_id}`
     * scheduler.JobTriggerDto
-  * graylog2.database.PersistedServiceImpl: services which require persistence (in Mongo) of the object they manage extend this service
+  * [graylog2.database.PersistedServiceImpl](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-server/src/main/java/org/graylog2/database/PersistedServiceImpl.java): services which require persistence (in Mongo) of the object they manage extend this service
