@@ -22,3 +22,6 @@ The extreme majority are REST resources.
   * graylog2
     * [database.PersistedServiceImpl](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-server/src/main/java/org/graylog2/database/PersistedServiceImpl.java): services which require persistence (in Mongo) of the object they manage extend this service
     * [streams.StreamRuleServiceImpl](https://github.com/Graylog2/graylog2-server/blob/5.1.3/graylog2-server/src/main/java/org/graylog2/streams/StreamRuleServiceImpl.java): example of a service which extends org.graylog2.database.PersistedServiceImpl
+
+# Other plugins
+* https://github.com/Graylog2/graylog-plugin-integrations
