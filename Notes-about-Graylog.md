@@ -11,8 +11,8 @@ The extreme majority are REST resources.
 
 The namespace which contains the bases classes used for database persistence is `org.graylog2.database`.
 There seems to be two possible ways to implement a service which handles persisted data:
-* PaginatedDbService<DTO> seems to be used with DTOs (Data Transfer Objects) which are used by the REST API?
-* PersistedServiceImpl seems to be for objects which are more internal?
+* PaginatedDbService<DTO> seems to be used with DTOs (Data Transfer Objects) which are used by the REST API? Relies on org.mongojack.JacksonDBCollection.
+* PersistedServiceImpl seems to be for objects which are more internal? Relies on com.mongodb.DBCollection.
 
 # Architecture
 
