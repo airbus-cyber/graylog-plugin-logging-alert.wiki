@@ -7,6 +7,13 @@ grep -rn "@Path"
 ```
 The extreme majority are REST resources.
 
+# Persistence
+
+The namespace which contains the bases classes used for database persistence is `org.graylog2.database`.
+There seems to be two possible ways to implement a service which handles persisted data:
+* PersistedServiceImpl
+* PaginatedDbService<DTO>
+
 # Architecture
 
 # Classes
