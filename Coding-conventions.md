@@ -115,3 +115,4 @@ TODO:
     EventNotificationContext context;
   ```
 * Avoid dead code, such as dead imports
+* Avoid ternary operator (`condition?expression1:expression2`)
